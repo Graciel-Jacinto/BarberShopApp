@@ -1,0 +1,576 @@
+*{ 
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+}
+body{ 
+    height: 100%;
+}
+.nome_do_usuario{ 
+    color: white;
+    font-size: 22px;
+}
+
+.mae{ 
+    background-color: black;
+    padding: 30px 10px 30px 10px;
+   
+}
+.elementos1{ 
+    padding:10px
+}
+.texto1{
+    display: flex;
+    flex-direction: column;
+    
+    gap: 10px;
+ }
+.texto1 i{
+    color: #ffbc1f;
+ }
+.elementos2{ 
+    padding:10px
+}
+.elementos2 i{ 
+    background-color: #191921;
+    border-radius: 30px;
+    padding: 20px;
+}
+.pesquisa{ 
+    background-color: #1c1c26;
+    color: white;
+    padding: 20px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+
+    
+}
+#name_search{ 
+    background-color: transparent;
+    border: none;
+    outline: none;
+    flex: 1;
+}
+
+
+.topo{ 
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+
+.slidemae{ 
+    display: flex;
+    flex-direction: column;
+    padding: 15px;
+} 
+
+.slide1{
+    background-color: #ffbc1f;
+    padding: 20px;
+    border-radius: 15px;
+    height: 150px;
+    display: flex;
+    flex-direction: column;
+    
+    justify-content: space-around;
+ }
+
+.slide-topo{ 
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+   
+   
+    border-radius: 15px;
+} 
+
+.promo{ 
+  
+} 
+.number{ 
+    
+} 
+
+.slide-texto{ 
+    width: 80%;
+    
+}
+
+.slide-icons{ 
+   
+    align-items: center;
+    display: flex;
+    flex-direction: column;
+} 
+
+.beneficios{ 
+    padding: 10px;
+    display: flex;
+    justify-content: space-around;
+} 
+
+.ben1{ 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+} 
+
+.ben1 i{ 
+    background-color: #fff8e6;
+    padding: 25px;
+    border-radius: 30px;
+    color: #efbe1c;
+    font-size: 20px;
+} 
+
+.apooint{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 20px 10px 20px ;
+    
+} 
+.geralapoint{ 
+    display: flex;
+    flex-direction: column;
+    border-radius: 30px;
+    padding: 10px;
+
+} 
+.detappoiment{ 
+   
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 15px 10px 15px;
+    align-items: center;
+    border: 1px solid #ededed;
+    border-bottom: 0px solid white;
+    border-radius: 10px 10px 0px 0px;
+} 
+.remaind{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+ }
+
+
+ #trocar{ 
+    position: absolute;
+    margin-left: -99999;
+    visibility: hidden;
+ }
+#trocar + label {
+  display: block;
+  position: relative;
+  cursor: pointer;
+  outline: none;
+  user-select: none;
+}
+
+.trocar_input + label {
+  padding: 2px;
+  width: 60px;
+  height: 30px;
+  background-color: #efbe1c;
+  border-radius: 60px;
+}
+
+
+
+.trocar_input+ label:before,
+.trocar_input+ label:after {
+  display: block;
+  position: absolute;
+  top: 1px;
+  left: 1px;
+  bottom: 1px;
+  content: '';
+}
+.trocar_input + label:before {
+  right: 1px;
+  background-color: #efbe1c;
+  border-radius: 60px;
+  transition: all 0.4s;
+}
+.trocar_input + label:after {
+  width: 30px;
+  background-color: #fffcfc;
+  border-radius: 60px;
+  transition: all 0.4s;
+}
+
+.trocar_inputchecked + label:before {
+  background-color: #8ce196;
+}
+.trocar_input:checked + label:after {
+  transform: translateX(30px);
+}
+
+.delimitar{ 
+    padding: 10px;
+    
+}
+
+.detalhes{ 
+    display: flex;
+border: 1px solid #ededed;
+    gap: 10px;
+} 
+
+.imagemdetalhes{ 
+    width: 40%;
+    height: 200px;
+    background-image: url(cut.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 20px;
+} 
+.detalhesbarber{ 
+    border-radius: 10px 10px 0px 0px;
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+
+} 
+
+hr {
+    width: 90%;
+    margin: 20px auto;
+    color: #ededed;
+}
+.rodape{ 
+    background-color: #1c1c26;
+    display: flex;
+    padding: 20px;
+    background-color: white;    
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+} 
+.footer{} 
+
+.cut{ 
+    background-color:black;
+    padding: 20px;
+    border-radius: 100%;
+}
+.cut i{
+    color: white;
+    font-size: 20px;
+ }
+
+ .home i{ 
+    color: #efbe1c;
+    font-size: 20px;
+    padding: 10px;
+ } 
+ .rodape i{ 
+    font-size: 25px;
+    gap: 10px;
+ }
+.explore { 
+     gap: 20px;
+    padding: 10px;
+} 
+.explore i{ 
+    padding: 0px 10px 10px 10px;
+    color: #cacaca;
+} 
+.explore p{ 
+    font-size: 18px;
+    color: #cacaca;
+} 
+.home { 
+    gap: 20px;
+    padding: 0px 10px 10px 10px;
+} 
+
+.home p{ 
+    font-size: 18px;
+    color: #efbe1c;
+} 
+.Messagem { 
+     gap: 20px;
+    padding: 10px;
+    
+} 
+
+.Messagem p{ 
+    font-size: 18px;
+    color: #cacaca;
+} 
+.Messagem i{
+    padding: 0px 10px 10px 10pxx;
+    color: #cacaca;
+ }
+
+
+.conta { 
+    gap: 20px;
+   
+} 
+.conta p{ 
+    font-size: 18px;
+    color: #cacaca;
+}
+.conta i{ 
+    padding: 0px 10px 10px 10px;
+    color: #cacaca;
+} 
+ /*TELA DE DETALHES*/
+
+ .imagemprincipal{ 
+    background-image: url(cut.jpg);
+    height: 320px;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: space-between;
+    flex-direction: column;
+ } 
+
+.topo_header{ 
+display: flex;
+flex-direction: row;
+justify-content: space-between;
+align-items: center;
+text-align: center;
+padding: 15px 20px 15px 20px;
+
+ } 
+ #Back{ 
+    padding: 15px;
+    border-radius: 100px;
+    background-color: #00000081;
+ } 
+#Back{ 
+   font-size: 20px;
+    color: white;
+ } 
+ #title{ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+   
+ } 
+ #title p{ 
+    font-size: 20px;
+    color: white;
+ } 
+ #option{ 
+    font-size: 20px;
+ } 
+ #option p{ 
+    font-size: 30px;
+    color: white;
+ } 
+ .slide-icons{ 
+    padding: 0px 0px 10px 0px;
+ } 
+ .slide-icons i{ 
+    color: white;
+    font-size: 30px;
+ } 
+/*loja-info"*/
+.loja-info{ 
+    margin-top: -10px;
+    background-color: white;
+    padding: 40px 20px 40px 20px;
+    border-radius: 25px;
+} 
+.loja-topo{ 
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+} 
+
+.loja-topo button{
+    padding: 8px;
+    border-radius: 10px; 
+    background-color: #f2fcf9;
+    color: #51bda9; 
+    border: none;
+} 
+
+.loja-detalhes{ 
+   
+} 
+.clinfo{ 
+   
+    display: flex;
+    padding: 5px 0px 5px 0px;
+    align-items: center;
+} 
+
+.clinfo i{ 
+   color: #efbe1c;
+   font-size: 20px;
+} 
+
+
+.acoes{ 
+    justify-content: space-between;
+    display: flex;
+    align-items: center;
+    padding: 10px 0px 0px 0px;
+} 
+.acao-item{ 
+text-align: center;
+    gap: 10px;
+    gap: 1px;
+} 
+.acao-item i{ 
+    font-size: 20px;
+    background-color: #fff8e6;
+    padding: 25px;
+    border-radius: 20px;
+    color: #fab948;
+} 
+.acao-item p{
+    font-size: 16px;
+    color: #1c1c26;
+ } 
+.botao-book{ 
+    justify-content: center;
+    display: flex;
+    padding: 10px;
+} 
+.botao-book button{
+    background-color: #fcb842;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 100px;
+    font-size: 20px;
+    color: white;
+
+} 
+.especialista{ 
+    padding: 0px 15px 0px 15px ;
+} 
+
+.especialista-topo{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 10px;
+ } 
+
+ .especialista-lista{ 
+    display: flex;
+ } 
+.especialista-card {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border: 1px solid #f0f1f2;
+    border-radius: 20px;
+    padding: 10px;
+    gap: 10px;
+}
+
+.especialista-card img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.especialista-card p {
+  margin-top: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #333;
+}
+
+
+
+/*TELA DE MY BOKKINH-CONTA*/
+.header{
+   
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+.header-tabs{
+    display: flex;
+    border-bottom: 1px solid rgb(215, 215, 215);
+}
+
+.tabs{
+ 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+    flex: 1;
+    padding: 20px;
+}
+
+li{
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+    color: #8a8a8a;
+}
+
+#ative{
+    color: #efbe1c;
+}
+.details{
+   
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    flex: 1;
+}
+.options{
+    gap: 20px;
+    display: flex;
+}
+.detappointment{
+   
+}
+.remind{
+   
+}
+
+.booking-card{
+    
+
+}
+#satausbotao{
+    background-color: #41c4ac;
+    padding: 8px;
+    border-radius: 20px;
+    border: none;
+    color: white;
+}
+.botaover{
+    align-items: center;
+    text-align: center;
+    padding: 20px 0px 20px 0px;
+}
+#bt_verrecibo{
+    border: 2px solid #efbe1c;
+    align-items: center;
+    padding: 15px 20px 15px 20px;
+    width: 300px;
+    border-radius: 20px;
+    color: #efbe1c;
+    background-color: transparent;
+    font-size: 18px;
+}
